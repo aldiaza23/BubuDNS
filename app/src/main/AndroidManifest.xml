@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ============================================================ -->
+    <!-- IZIN JARINGAN                                                -->
+    <!-- ============================================================ -->
+
+    <!-- Akses jaringan untuk DNS upstream -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+
+    <!-- Untuk mendeteksi status koneksi (opsional, tapi disarankan) -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- ============================================================ -->
+    <!-- IZIN NOTIFIKASI                                              -->
+    <!-- ============================================================ -->
+
+    <!-- Izin notifikasi Android 13+ (API 33) -->
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- ============================================================ -->
+    <!-- IZIN FOREGROUND SERVICE                                      -->
+    <!-- ============================================================ -->
+
+    <!-- Foreground Service (wajib sejak Android 9 / API 28) -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <!-- Android 14+ (API 34): wajib jika foregroundServiceType=systemExempted -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+
+    <!-- ============================================================ -->
+    <!-- IZIN VPN                                                     -->
+    <!-- ============================================================ -->
+
+    <!-- Tidak perlu deklarasi khusus; BIND_VPN_SERVICE dipegang sistem.
+         Namun menambahkan ini membantu kompatibilitas OEM tertentu. -->
+    <uses-permission
+        android:name="android.permission.BIND_VPN_SERVICE"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- ============================================================ -->
+    <!-- IZIN PENYIMPANAN (untuk BubuLog)                             -->
+    <!-- ============================================================ -->
+
+    <!-- Android 11+ (API 30): akses seluruh file -->
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <!-- Fallback untuk Android 9 dan ke bawah -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29"
+        tools:ignore="ScopedStorage" />
+
+    <!-- ============================================================ -->
+    <!-- IZIN TAMBAHAN AGAR TIDAK DIBUNUH OEM (Oppo/ColorOS, Xiaomi)  -->
+    <!-- ============================================================ -->
+
+    <!-- Mengizinkan service berjalan di background tanpa dibatasi -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Wajib agar FGS tidak dihentikan saat perangkat idle (Doze) -->
+    <uses-permission
+        android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- Wake lock agar worker DNS tidak mati saat layar mati -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+
+    <!-- ============================================================ -->
+    <!-- APLIKASI                                                     -->
+    <!-- ============================================================ -->
+
+    <application
+        android:allowBackup="false"
+        android:label="BubuDNS"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:targetApi="34"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
+
+        <!-- ======================================================== -->
+        <!-- ACTIVITY UTAMA                                           -->
+        <!-- ======================================================== -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- ======================================================== -->
+        <!-- VPN SERVICE                                              -->
+        <!-- ======================================================== -->
+
+        <service
+            android:name=".DnsVpnService"
+            android:permission="android.permission.BIND_VPN_SERVICE"
+            android:exported="true"
+            android:foregroundServiceType="systemExempted"
+            android:stopWithTask="false">
+
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+
+            <!-- Catatan: selalu-on VPN dinonaktifkan.
+                 Jika ingin mengaktifkan Always-On VPN,
+                 ubah value menjadi "true" dan tambahkan
+                 activity konfirmasi sesuai dokumentasi Android. -->
+            <meta-data
+                android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON"
+                android:value="false" />
+
+        </service>
+
+    </application>
+
+</manifest>
