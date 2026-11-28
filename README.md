@@ -96,4 +96,6 @@ resmi pengembangan BubuDNS.
 
 *Built with stability in mind.*
 
+**IF IT AIN'T BROKE, DON'T FIX IT!**
+
 </div>
