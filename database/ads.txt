@@ -114565,6 +114565,7 @@ content.mkt931.com
 content.mkt932.com
 content.mkt941.com
 content.mql5.com
+content.offerwall.unity3d.com
 content.pollster.pl
 content.pop6.com
 content.prev.connexion.hellobank.fr
@@ -141201,6 +141202,7 @@ eventer-display.bqstreamer.com
 eventer-lightning.bqstreamer.com
 eventer-upsdisplay.bqstreamer.com
 eventer-widget.bqstreamer.com
+eventfnt-asia.dsp-api.moloco.com
 eventgateway.soundcloud.com
 eventgeek.goatcounter.com
 eventgw.twilio.com
@@ -155634,6 +155636,7 @@ gateway-02.com
 gateway-2.adsfall.com
 gateway-2.restartad.com
 gateway-a.unityads.unity3d.com
+gateway-b.offerwall.unity3d.com
 gateway-b.unityads.unity3d.com
 gateway-eu-de-01.gadsme.com
 gateway-eu-fo.gadsme.com
@@ -199089,6 +199092,7 @@ metabitbluffs.cyou
 metabitunbed.com
 metabolicparent.com
 metaconex.io
+metadata-config-service.magnite.com
 metadata.io
 metadotcom.fbthirdpartypixel.com
 metadsp.co.uk
@@ -201019,7 +201023,6 @@ metrics2.mayadelorez.com
 metrics2.unity.cn
 metrics3.julius.ai
 metrics4.dentrodahistoria.com.br
-metadata-config-service.magnite.com
 metricsdirect.com
 metricsgate.com
 metricsjs.link
@@ -249450,7 +249453,6 @@ sdk-tracking.iad-06.braze.com
 sdk-tracking.iad-07.braze.com
 sdk-writer.eu.smartlook.cloud
 sdk-writer.sg.smartlook.cloud
-sdkopmetrics-us.dsp-api.moloco.com
 sdk.1rtb.net
 sdk.51.la
 sdk.ad.smaato.net
@@ -249631,6 +249633,7 @@ sdkock.inapps.appsflyersdk.com
 sdkock.launches.appsflyersdk.com
 sdkock.register.appsflyersdk.com
 sdkopmetrics-eu.dsp-api.moloco.com
+sdkopmetrics-us.dsp-api.moloco.com
 sdkoptedge.chinanetcenter.com
 sdkreport.e.qq.com
 sdks.automizely-analytics.com
@@ -292536,6 +292539,7 @@ vibe.aiok.me
 vibe.us.intellitxt.com
 vibeaconstr.onezapp.com
 vibeart.pl
+vibecast-vistawave.com
 vibermedia-d.openx.net
 viblance.containers.piwik.pro
 vibnpoar.com
@@ -295710,7 +295714,6 @@ vuxnww.dlsdk.appsflyersdk.com
 vuxnww.launches.appsflyersdk.com
 vuxocap-vip.io
 vuyjemuxrfesj.online
-vibecast-vistawave.com
 vuzeko.com
 vuzfmaofzw.in
 vuzismoothie.net
