@@ -64,12 +64,15 @@
 7345023508.fxmconnect.com
 777seo.com
 77tracking.com
+7cefc66074df4dad.ingest.threatcast.guardsquare.com
+7cefc66074df4dad.threatcast.guardsquare.com
 7pud.com
 82o9v830.com
 8digits.com
 9nl.eu
 a-counters.com
 a-fds.youborafds01.com
+a-graph.facebook.com
 a-reporting.nytimes.com
 a-ring.msedge.net
 a-us-east.rfihub.com.akadns.net
@@ -2818,6 +2821,7 @@ anapixel.elmundo.es
 anapixel.marca.com
 ancientact.com
 andmlb.kshwtj.com
+android-safebrowsing.google.com
 android.bugly.qq.com
 andyhoppe.com
 anfe8trk.com
@@ -2929,6 +2933,7 @@ aplfb8trk.com
 aplo-evnt.com
 apm-rum-ind.inf.miui.com
 apm.qwant.com
+apmplus.volces.com
 apolloprogram.io
 app-analytics-de.huami.com
 app-analytics-ru.huami.com
@@ -3098,6 +3103,7 @@ auth-launcher-na.hismarttv.com
 auth-na.hismarttv.com
 auth.api.gitv.tv
 auth.be.sec.miui.com
+auth.split.io
 authbe.sec.intl.miui.com
 autoaudience.com
 autoid.com
@@ -3706,6 +3712,7 @@ cdn.mateti.net
 cdn.mercent.com
 cdn.mypcbackup.com
 cdn.pdst.fm
+cdn.perfops.net
 cdn.pranmcpkx.com
 cdn.ravm.tv
 cdn.smartclip.net
@@ -6677,6 +6684,7 @@ iplogger.ru
 ipmeta.io
 ipredictive.com
 ipstack.com
+ipwho.is
 iq-ad-lgsmartad-com.aws-prd.net
 iq.ad.lgsmartad.com
 iq.afterpay.com
@@ -9638,6 +9646,7 @@ mps.nbcuni.com
 mpstat.us
 mq.lgsmartad.com
 mqs-log.miui.com
+mqtt-mini.facebook.com
 mr-ad-lgsmartad-com.aws-prd.net
 mr-rank.de
 mr.ad.lgsmartad.com
@@ -9913,6 +9922,9 @@ o.fandango.com
 o.opentable.com
 o.swisscom.ch
 o2o.api.xiaomi.com
+o33249.ingest.sentry.io
+o4507825731862528.ingest.us.sentry.io
+o4510887187841024.ingest.us.sentry.io
 oabvftvdl78.alphonso.tv
 oadz.com
 oafishchance.com
@@ -9992,6 +10004,7 @@ oempprd.samsungcloudsolution.net
 oewabox.at
 offerstrack.net
 ohm-dot-hackster-io.appspot.com
+ohttp-relay-safebrowsing-android.google.fastly-edge.com
 oimg.nbcuni.com
 ojrq.net
 ojstejnuo72.alphonso.tv
@@ -10238,6 +10251,8 @@ pase-analytics.com
 passivepolo.com
 pastepot.com
 pastoralroad.com
+path1.xtracloud.net
+path2.xtracloud.net
 payclick.it
 pb-stats.brid.tv
 pbbl.co
@@ -12092,6 +12107,7 @@ savoryorange.com
 say.ac
 sayac.net.tr
 saymedia.com
+sb-ssl.google.com
 sbeacon.sina.com.cn
 sbifpdbzb7.alphonso.tv
 sbird.xyz
@@ -12327,6 +12343,7 @@ sextracker.com
 sexystat.com
 sf.ezoiccdn.com
 sf14g.com
+sf16-static.i18n-pglstatp.com
 sf88trk.com
 sg-ad-lgsmartad-com.aws-prd.net
 sg.ad.lgsmartad.com
@@ -14677,6 +14694,7 @@ stats.futurdigital.fr
 stats.g.doubleclick.net
 stats.ganipara.com
 stats.gateio.ch
+stats.gc.apple.com
 stats.gea-waldviertler.at
 stats.gera.de
 stats.getcloud.info
@@ -15130,6 +15148,7 @@ ststandard.com
 stt.dell.com
 stt.nvidia.com
 stt.tab.com.au
+stun.l.google.com
 stupendoussleet.com
 stupendoussnow.com
 stupidscene.com
