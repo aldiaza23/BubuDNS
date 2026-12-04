@@ -2821,7 +2821,6 @@ anapixel.elmundo.es
 anapixel.marca.com
 ancientact.com
 andmlb.kshwtj.com
-android-safebrowsing.google.com
 android.bugly.qq.com
 andyhoppe.com
 anfe8trk.com
@@ -6684,7 +6683,6 @@ iplogger.ru
 ipmeta.io
 ipredictive.com
 ipstack.com
-ipwho.is
 iq-ad-lgsmartad-com.aws-prd.net
 iq.ad.lgsmartad.com
 iq.afterpay.com
@@ -10004,7 +10002,6 @@ oempprd.samsungcloudsolution.net
 oewabox.at
 offerstrack.net
 ohm-dot-hackster-io.appspot.com
-ohttp-relay-safebrowsing-android.google.fastly-edge.com
 oimg.nbcuni.com
 ojrq.net
 ojstejnuo72.alphonso.tv
@@ -12107,7 +12104,6 @@ savoryorange.com
 say.ac
 sayac.net.tr
 saymedia.com
-sb-ssl.google.com
 sbeacon.sina.com.cn
 sbifpdbzb7.alphonso.tv
 sbird.xyz
@@ -15148,7 +15144,6 @@ ststandard.com
 stt.dell.com
 stt.nvidia.com
 stt.tab.com.au
-stun.l.google.com
 stupendoussleet.com
 stupendoussnow.com
 stupidscene.com
