@@ -440165,3 +440165,6 @@ zzzmxvoxooaat.site
 adservfnt-us.dsp-api.moloco.com
 nt-adservfnt-asia.dsp-api.moloco.com
 nt-adservfnt-eu.dsp-api.moloco.com
+
+imasdk.googleapis.com
+lifecircle.app

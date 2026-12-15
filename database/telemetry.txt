@@ -76,3 +76,8 @@ www.everestjs.net
 www.googleadservices.com
 www.googletagmanager.com
 yumenetworks.com
+
+7cefc66074df4dad.ingest.threatcast.guardsquare.com
+firebase-settings.crashlytics.com
+o33249.ingest.sentry.io
+sentry.mydramawave.com
